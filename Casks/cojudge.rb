@@ -1,6 +1,6 @@
 cask "cojudge" do
-  version "0.14.4"
-  sha256 "7cc08a54ff9b7d38d8a67a761e84a10af1be1087fc8a2f08eaae019d3476fae7"
+  version "0.14.5"
+  sha256 "681e1ad421eed6e15fb5ea8da7bac0fdc2a08ad51e0fb3cb4e40ac92c9546b95"
 
   url "https://github.com/cojudge/cojudge/releases/download/v#{version}/Cojudge_#{version}_universal.dmg"
   name "Cojudge"
